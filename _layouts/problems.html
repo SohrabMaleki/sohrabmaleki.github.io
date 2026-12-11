@@ -1,0 +1,18 @@
+---
+layout: default
+---
+<header class="page-heading">
+  <h1>{{ page.title | escape }}</h1>
+  <div class="prose">{{ content }}</div>
+</header>
+{% assign problems = site.problems | sort: 'date' | reverse %}
+{% for problem in problems %}
+<article class="entry">
+  <h2 class="entry-title" dir="auto"><a href="{{ problem.url | relative_url }}">{{ problem.title | escape }}</a></h2>
+  {% if problem.topics and problem.topics != empty %}<p class="entry-meta" dir="auto">{{ problem.topics | join: ' · ' | escape }}</p>{% endif %}
+  {% if problem.teaser and problem.teaser != empty %}<p class="prose" dir="auto">{{ problem.teaser | escape }}</p>{% endif %}
+  {% include problem-download.html problem=problem %}
+</article>
+{% else %}
+<p>No problems have been posted yet.</p>
+{% endfor %}

@@ -17,6 +17,9 @@ collections:
   notes:
     output: true
     permalink: /notes/:name/
+  problems:
+    output: true
+    permalink: /problems/:name/
   publications:
     output: true
     permalink: /publications/:name/
@@ -48,6 +51,11 @@ defaults:
     type: notes
   values:
     layout: entry
+- scope:
+    path: ''
+    type: problems
+  values:
+    layout: problem
 - scope:
     path: ''
     type: research

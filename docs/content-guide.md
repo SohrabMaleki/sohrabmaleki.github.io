@@ -46,6 +46,26 @@ Add another category in `_data/note_sections.yml` with `key`, `title`, `collecti
 and Markdown `description`. `collection` is `notes` or `research`.
 Optional `after_links` is Markdown for a postscript shown after download buttons.
 
+## Problems
+
+Copy [the problem template](content-templates/problem.md) into `_problems/` and give
+it a stable lowercase filename with hyphens, such as `pendulum-soliton.md`. Write
+the full statement in the Markdown body. The Problems archive shows the `title`,
+`topics`, and `teaser`, ordered by `date` (newest first). Use an ISO date such as
+`2026-12-11` and remove `published: false` when the problem is ready.
+
+Put the PDF at `files/problems/pendulum-soliton/problem.pdf`, using the same slug
+as the Markdown filename. The download link on the archive and individual page
+appears automatically when the PDF exists. Keep any figures in the same folder.
+
+Use `$$\omega_0$$` inline for equations, or put `$$` delimiters on their own lines
+for a displayed equation. For a Persian statement, set `lang: fa` and
+`direction: rtl` in the front matter. For a figure, use a base-URL-aware link:
+
+```liquid
+![Chain of coupled pendulums]({{ '/files/problems/pendulum-soliton/chain.svg' | relative_url }})
+```
+
 ## Publications
 
 Use `category: journal-articles`, `conference-proceedings`, or `preprints`, plus

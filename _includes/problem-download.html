@@ -1,0 +1,8 @@
+{% assign problem_name = include.problem.path | split: '/' | last | remove: '.md' %}
+{% assign pdf_path = '/files/problems/' | append: problem_name | append: '/problem.pdf' %}
+{% assign pdf = site.static_files | where: 'path', pdf_path | first %}
+{% if pdf %}
+  {% unless include.button %}<div class="resources">{% endunless %}
+  <a{% if include.button %} class="button"{% endif %} href="{{ pdf.path | relative_url }}" download>Download PDF</a>
+  {% unless include.button %}</div>{% endunless %}
+{% endif %}

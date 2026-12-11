@@ -14,6 +14,7 @@ The custom domain remains **sohrabmaleki.ir**. Existing URLs (`index.html`,
 | Talks | `_talks/*.md` | Talks page, grouped by `series`, and individual pages |
 | Study-circle introductions | `_talk_series/*.md` | Talks page, ordered by `order` |
 | Notes and paper reviews | `_notes/*.md` | Notes page, grouped by `category`, and individual pages |
+| Problems | `_problems/*.md` with PDFs in `files/problems/<slug>/problem.pdf` | Problems page, newest first, and individual pages |
 | Research write-ups | `_research/*.md` | My Insights on Notes, Research archive, and individual pages |
 | Publications | `_publications/*.md` | Publications archive and individual pages |
 | Projects | `_projects/*.md` | Projects archive and individual pages |
@@ -27,7 +28,7 @@ Templates use `published: false` so unfinished examples cannot appear on the liv
 Remove that line, or set it to `true`, when ready. See [the content guide](docs/content-guide.md).
 
 Existing research is still shown under **My Insights** on `notes.html` to preserve
-the existing presentation. The shared navigation includes CV, Notes, Talks, and Research; the site name links home.
+the existing presentation. The shared navigation includes CV, Notes, Problems, Talks, and Research. The site name links home.
 Enable Publications or Projects in `_data/navigation.yml` when desired.
 Their archive pages already exist at `/publications.html`, `/research.html`, and
 `/projects.html`.

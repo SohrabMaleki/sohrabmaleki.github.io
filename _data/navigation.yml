@@ -7,6 +7,9 @@
 - label: Notes
   url: /notes.html
   enabled: true
+- label: Problems
+  url: /problems.html
+  enabled: true
 - label: Talks
   url: /talks.html
   enabled: true

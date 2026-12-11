@@ -96,7 +96,7 @@ def check(root, baseurl):
             with path.open('rb') as stream:
                 if b'%PDF-' not in stream.read(1024):
                     errors.append(f'{relative}: invalid PDF header')
-    for required in ['index.html', 'cv.html', 'notes.html', 'talks.html', 'publications.html',
+    for required in ['index.html', 'cv.html', 'notes.html', 'problems.html', 'talks.html', 'publications.html',
                      'research.html', 'projects.html', '404.html', 'CNAME', 'sitemap.xml',
                      'google2a79bfa1ab9ebcb0.html']:
         if required not in inventory:

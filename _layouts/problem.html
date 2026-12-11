@@ -1,0 +1,16 @@
+---
+layout: default
+---
+<p class="back-link"><a href="{{ '/problems.html' | relative_url }}">&larr; Back to Problems</a></p>
+<article class="entry entry-detail">
+  <header class="page-heading">
+    <div class="page-heading-row">
+      <h1 dir="auto">{{ page.title | escape }}</h1>
+      {% include problem-download.html problem=page button=true %}
+    </div>
+    {% if page.topics and page.topics != empty %}<p class="entry-meta" dir="auto">{{ page.topics | join: ' · ' | escape }}</p>{% endif %}
+  </header>
+  <div class="prose problem-statement"{% if page.lang %} lang="{{ page.lang | escape }}"{% endif %}{% if page.direction == 'rtl' %} dir="rtl"{% endif %}>
+    {{ content }}
+  </div>
+</article>
