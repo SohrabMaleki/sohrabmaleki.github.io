@@ -123,9 +123,9 @@ $$
 |\psi_b(j)|\propto e^{-|j|/\xi},
 $$
 
-and determine the localization length $$\xi$$ as a function of $V/t$.
+and determine the localization length $$\xi$$ as a function of $$V/t$$.
 
-Plot the probability distribution $$\abs{\psi_b(j)}^2$$ for several impurity strengths.
+Plot the probability distribution $$\lvert\psi_b(j)\rvert$$ for several impurity strengths.
 
 Compare the wave functions corresponding to attractive and repulsive impurities.
 
@@ -153,7 +153,7 @@ $$
 \int_{-\infty}^{\infty}A_0(\omega)\,d\omega=1.
 $$
 
-Plot the continuum contribution and investigate how spectral weight is transferred from the continuum to the bound state as $$|V|$$ increases.
+Plot the continuum contribution and investigate how spectral weight is transferred from the continuum to the bound state as $$\lvert V\rvert$$ increases.
 
 ## (f) Limiting cases
 
