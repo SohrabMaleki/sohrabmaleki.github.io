@@ -1,5 +1,5 @@
 {% assign problem_name = include.problem.path | split: '/' | last | remove: '.md' %}
-{% assign pdf_path = '/files/problems/' | append: problem_name | append: '/problem.pdf' %}
+{% assign pdf_path = '/files/problems/' | append: problem_name | append: '.pdf' %}
 {% assign pdf = site.static_files | where: 'path', pdf_path | first %}
 {% if pdf %}
   {% unless include.button %}<div class="resources">{% endunless %}

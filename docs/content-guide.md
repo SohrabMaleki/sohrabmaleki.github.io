@@ -54,16 +54,16 @@ the full statement in the Markdown body. The Problems archive shows the `title`,
 `topics`, and `teaser`, ordered by `date` (newest first). Use an ISO date such as
 `2026-12-11` and remove `published: false` when the problem is ready.
 
-Put the PDF at `files/problems/pendulum-soliton/problem.pdf`, using the same slug
-as the Markdown filename. The download link on the archive and individual page
-appears automatically when the PDF exists. Keep any figures in the same folder.
+Put the PDF at `files/problems/pendulum-soliton.pdf`, using the same base name as
+the Markdown file. The download link on the archive and individual page appears
+automatically when the PDF exists. You can keep figures in `files/problems/` too.
 
 Use `$$\omega_0$$` inline for equations, or put `$$` delimiters on their own lines
 for a displayed equation. For a Persian statement, set `lang: fa` and
 `direction: rtl` in the front matter. For a figure, use a base-URL-aware link:
 
 ```liquid
-![Chain of coupled pendulums]({{ '/files/problems/pendulum-soliton/chain.svg' | relative_url }})
+![Chain of coupled pendulums]({{ '/files/problems/pendulum-soliton-chain.svg' | relative_url }})
 ```
 
 ## Publications

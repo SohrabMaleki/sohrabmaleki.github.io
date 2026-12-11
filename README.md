@@ -14,7 +14,7 @@ The custom domain remains **sohrabmaleki.ir**. Existing URLs (`index.html`,
 | Talks | `_talks/*.md` | Talks page, grouped by `series`, and individual pages |
 | Study-circle introductions | `_talk_series/*.md` | Talks page, ordered by `order` |
 | Notes and paper reviews | `_notes/*.md` | Notes page, grouped by `category`, and individual pages |
-| Problems | `_problems/*.md` with PDFs in `files/problems/<slug>/problem.pdf` | Problems page, newest first, and individual pages |
+| Problems | `_problems/*.md` with matching PDFs in `files/problems/*.pdf` | Problems page, newest first, and individual pages |
 | Research write-ups | `_research/*.md` | My Insights on Notes, Research archive, and individual pages |
 | Publications | `_publications/*.md` | Publications archive and individual pages |
 | Projects | `_projects/*.md` | Projects archive and individual pages |
