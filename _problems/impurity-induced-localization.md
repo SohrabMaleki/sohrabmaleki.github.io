@@ -25,7 +25,7 @@ $$
 H_{\mathrm{imp}}=Vc_0^\dagger c_0.
 $$
 
-Here, $t>0$ is the nearest-neighbor hopping amplitude, and $V$ is the impurity potential, which can be either positive or negative. Take the lattice spacing and $\hbar$ to be unity.
+Here, $t>0$ is the nearest-neighbor hopping amplitude, and $V$ is the impurity potential, which can be either positive or negative. Take the lattice spacing and $$\hbar$$ to be unity.
 
 Define the retarded single-particle Green's functions
 
@@ -47,7 +47,7 @@ $$
 
 ## (a) Unperturbed system
 
-Diagonalize $H_0$ using a Fourier transformation and obtain its energy spectrum.
+Diagonalize $$H_0$$ using a Fourier transformation and obtain its energy spectrum.
 
 Calculate the local Green's function
 
@@ -69,13 +69,13 @@ Discuss its behavior near the band edges.
 
 ## (b) Green's function in the presence of the impurity
 
-Using the definitions of $G$ and $G^{(0)}$, derive the Dyson equation
+Using the definitions of $G$ and $$G^{(0)}$$, derive the Dyson equation
 
 $$
 G=G^{(0)}+G^{(0)}H_{\mathrm{imp}}G.
 $$
 
-Obtain an exact expression for $G_{ij}(\omega)$ in terms of the unperturbed Green's functions.
+Obtain an exact expression for $$G_{ij}(\omega)$$ in terms of the unperturbed Green's functions.
 
 In particular, calculate the local Green's function at the impurity site,
 
@@ -85,14 +85,14 @@ $$
 
 ## (c) Emergence of a bound state
 
-Investigate the poles of $G_{00}(\omega)$ outside the energy band of the unperturbed Hamiltonian.
+Investigate the poles of $$G_{00}(\omega)$$ outside the energy band of the unperturbed Hamiltonian.
 
 - Under what conditions does a bound state appear?
-- Determine its energy $E_b$ as a function of $V$.
+- Determine its energy $$E_b$$ as a function of $$V$$.
 - Is there a minimum impurity strength required for a bound state to exist?
 - What is the physical difference between attractive and repulsive impurities?
 
-Plot $E_b/t$ as a function of $V/t$, indicating the original energy band.
+Plot $$E_b/t$$ as a function of $$V/t$$, indicating the original energy band.
 
 ## (d) Spatial structure of the bound state
 
@@ -123,9 +123,9 @@ $$
 |\psi_b(j)|\propto e^{-|j|/\xi},
 $$
 
-and determine the localization length $\xi$ as a function of $V/t$.
+and determine the localization length $$\xi$$ as a function of $V/t$.
 
-Plot the probability distribution $|\psi_b(j)|^2$ for several impurity strengths.
+Plot the probability distribution $$|\psi_b(j)|^2$$ for several impurity strengths.
 
 Compare the wave functions corresponding to attractive and repulsive impurities.
 
@@ -145,7 +145,7 @@ A_0(\omega)=A_{\mathrm{cont}}(\omega)
 +Z_b\delta(\omega-E_b).
 $$
 
-Calculate the spectral weight $Z_b$ associated with the bound state.
+Calculate the spectral weight $$Z_b$$ associated with the bound state.
 
 Verify the spectral sum rule
 
@@ -153,7 +153,7 @@ $$
 \int_{-\infty}^{\infty}A_0(\omega)\,d\omega=1.
 $$
 
-Plot the continuum contribution and investigate how spectral weight is transferred from the continuum to the bound state as $|V|$ increases.
+Plot the continuum contribution and investigate how spectral weight is transferred from the continuum to the bound state as $$|V|$$ increases.
 
 ## (f) Limiting cases
 
@@ -165,9 +165,9 @@ $$
 
 Obtain the leading-order behavior of:
 
-- The bound-state energy $E_b$.
-- The localization length $\xi$.
-- The spectral weight $Z_b$.
+- The bound-state energy $$E_b$$.
+- The localization length $$\xi$$.
+- The spectral weight $$Z_b$$.
 
 Explain the physical meaning of these limits.
 
