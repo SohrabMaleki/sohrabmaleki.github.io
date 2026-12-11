@@ -69,7 +69,7 @@ Discuss its behavior near the band edges.
 
 ## (b) Green's function in the presence of the impurity
 
-Using the definitions of $G$ and $$G^{(0)}$$, derive the Dyson equation
+Using the definitions of $$G$$ and $$G^{(0)}$$, derive the Dyson equation
 
 $$
 G=G^{(0)}+G^{(0)}H_{\mathrm{imp}}G.
@@ -125,7 +125,7 @@ $$
 
 and determine the localization length $$\xi$$ as a function of $V/t$.
 
-Plot the probability distribution $$|\psi_b(j)|^2$$ for several impurity strengths.
+Plot the probability distribution $$\abs{\psi_b(j)}^2$$ for several impurity strengths.
 
 Compare the wave functions corresponding to attractive and repulsive impurities.
 
