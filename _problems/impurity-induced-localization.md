@@ -1,12 +1,10 @@
 ---
-title: A Soliton in a Chain of Pendulums
+title: Impurity-Induced Localization in a Tight-Binding Chain
 date: 2026-12-11
-topics: [Classical Mechanics, Waves]
-teaser: What happens when you turn the last pendulum through one full revolution?
+topics: [Many-Body Physics, Green's Function]
+teaser: How a single impurity in a chain leads to a localized bound state?
 ---
 
-
-# Impurity-Induced Localization in a Tight-Binding Chain
 
 Consider an infinite one-dimensional tight-binding chain with a single impurity located at site $j=0$. The Hamiltonian is
 
